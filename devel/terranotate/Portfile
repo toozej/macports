@@ -1,0 +1,19 @@
+PortSystem 1.0
+name terranotate
+version 0.4.16
+categories devel
+license GPL-3
+maintainers nomaintainer
+description {"Terraform Comment Parser and Validator"}
+long_description $description
+homepage https://github.com/toozej/monogo
+master_sites https://github.com/toozej/monogo/releases/download/apps/terranotate/v0.4.16/
+dist_subdir $name/$version
+distname terranotate_Darwin_all
+checksums sha256 57702f2f34f7d56696f4c9cdba5b128c3cbe3a1a8bd6991d9b65b888d6792c71 size 8591701
+extract.mkdir yes
+use_configure no
+build {}
+destroot {
+    xinstall -m 755 $worksrcpath/terranotate $destroot$prefix/bin/terranotate
+}
