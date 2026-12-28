@@ -1,0 +1,19 @@
+PortSystem 1.0
+name url2anki
+version 1.3.16
+categories devel
+license GPL-3
+maintainers nomaintainer
+description {"Generate Anki flashcards from a URL"}
+long_description $description
+homepage https://github.com/toozej/monogo
+master_sites https://github.com/toozej/monogo/releases/download/apps/url2anki/v1.3.16/
+dist_subdir $name/$version
+distname url2anki_Darwin_all
+checksums sha256 e0aada7f4802008c07688e9d82f94ed19b253684bdf5745b9c2c816049119927 size 7533287
+extract.mkdir yes
+use_configure no
+build {}
+destroot {
+    xinstall -m 755 $worksrcpath/url2anki $destroot$prefix/bin/url2anki
+}
