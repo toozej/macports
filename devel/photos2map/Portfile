@@ -1,0 +1,19 @@
+PortSystem 1.0
+name photos2map
+version 1.4.0
+categories devel
+license GPL-3
+maintainers nomaintainer
+description {"Generate GPX map from photos' EXIF data"}
+long_description $description
+homepage https://github.com/toozej/monogo
+master_sites https://github.com/toozej/monogo/releases/download/apps/photos2map/v1.4.0/
+dist_subdir $name/$version
+distname photos2map_Darwin_all
+checksums sha256 28bfa3f8eca264d181379f14cbad1b6183dd4c0a741302f4bc6b64468332b48e size 10249218
+extract.mkdir yes
+use_configure no
+build {}
+destroot {
+    xinstall -m 755 $worksrcpath/photos2map $destroot$prefix/bin/photos2map
+}
