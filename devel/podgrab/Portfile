@@ -1,0 +1,19 @@
+PortSystem 1.0
+name podgrab
+version 0.3.17
+categories devel
+license GPL-3
+maintainers nomaintainer
+description {"A self-hosted podcast manager/downloader/archiver tool to download podcast episodes as soon as they become live with an integrated player."}
+long_description $description
+homepage https://github.com/toozej/monogo
+master_sites https://github.com/toozej/monogo/releases/download/apps/podgrab/v0.3.17/
+dist_subdir $name/$version
+distname podgrab_Darwin_all
+checksums sha256 298b3cbe640216a0fcf3a48c3670b91a3741dd2a753db9d95ded08a4d7fd47b3 size 34195958
+extract.mkdir yes
+use_configure no
+build {}
+destroot {
+    xinstall -m 755 $worksrcpath/podgrab $destroot$prefix/bin/podgrab
+}
