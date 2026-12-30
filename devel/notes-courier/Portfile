@@ -1,0 +1,19 @@
+PortSystem 1.0
+name notes-courier
+version 1.0.15
+categories devel
+license GPL-3
+maintainers nomaintainer
+description {"Move notes from Simplenote, Memos, or Obsidian to Memos, Obsidian, Hugo, or go-vite"}
+long_description $description
+homepage https://github.com/toozej/monogo
+master_sites https://github.com/toozej/monogo/releases/download/apps/notes-courier/v1.0.15/
+dist_subdir $name/$version
+distname notes-courier_Darwin_all
+checksums sha256 a20c137e906fa7958e2458ce3438f721901f11497e2fd348c234c89188a82954 size 7472911
+extract.mkdir yes
+use_configure no
+build {}
+destroot {
+    xinstall -m 755 $worksrcpath/notes-courier $destroot$prefix/bin/notes-courier
+}
