@@ -1,16 +1,16 @@
 PortSystem 1.0
 name terranotate
-version 0.4.16
+version 0.4.17
 categories devel
 license GPL-3
 maintainers nomaintainer
 description {"Terraform Comment Parser and Validator"}
 long_description $description
 homepage https://github.com/toozej/monogo
-master_sites https://github.com/toozej/monogo/releases/download/apps/terranotate/v0.4.16/
+master_sites https://github.com/toozej/monogo/releases/download/apps/terranotate/v0.4.17/
 dist_subdir $name/$version
 distname terranotate_Darwin_all
-checksums sha256 57702f2f34f7d56696f4c9cdba5b128c3cbe3a1a8bd6991d9b65b888d6792c71 size 8591701
+checksums sha256 49b7e3aec7731c529cbc1461d0ec943fdf307135896113371c71227162b7ab00 size 8642421
 extract.mkdir yes
 use_configure no
 build {}
