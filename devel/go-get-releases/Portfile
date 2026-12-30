@@ -1,0 +1,19 @@
+PortSystem 1.0
+name go-get-releases
+version 2.0.17
+categories devel
+license GPL-3
+maintainers nomaintainer
+description {"Store and verify the latest stable forge release packages"}
+long_description $description
+homepage https://github.com/toozej/monogo
+master_sites https://github.com/toozej/monogo/releases/download/apps/go-get-releases/v2.0.17/
+dist_subdir $name/$version
+distname go-get-releases_Darwin_all
+checksums sha256 565b233b63e2a6825678029b2839292dce4470773ab21a5081d01a9865075139 size 7754484
+extract.mkdir yes
+use_configure no
+build {}
+destroot {
+    xinstall -m 755 $worksrcpath/go-get-releases $destroot$prefix/bin/go-get-releases
+}
