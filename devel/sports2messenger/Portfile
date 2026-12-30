@@ -1,16 +1,16 @@
 PortSystem 1.0
 name sports2messenger
-version 1.0.8
+version 1.1.0
 categories devel
 license GPL-3
 maintainers nomaintainer
 description {"Send sports scores and game updates to subscribed users"}
 long_description $description
 homepage https://github.com/toozej/monogo
-master_sites https://github.com/toozej/monogo/releases/download/apps/sports2messenger/v1.0.8/
+master_sites https://github.com/toozej/monogo/releases/download/apps/sports2messenger/v1.1.0/
 dist_subdir $name/$version
 distname sports2messenger_Darwin_all
-checksums sha256 705750e82582a09a766f89aa63b41a6af7ed305d6e7680ead6063d3a32b647a1 size 16182652
+checksums sha256 c9c4b25c9db25036582f840e437a67d671d8e4c88cfde71b111e5b47b073d8e5 size 16182659
 extract.mkdir yes
 use_configure no
 build {}
