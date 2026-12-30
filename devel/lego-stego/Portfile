@@ -1,0 +1,19 @@
+PortSystem 1.0
+name lego-stego
+version 0.3.17
+categories devel
+license GPL-3
+maintainers nomaintainer
+description {"Go-based CLI tool for Steganography"}
+long_description $description
+homepage https://github.com/toozej/monogo
+master_sites https://github.com/toozej/monogo/releases/download/apps/lego-stego/v0.3.17/
+dist_subdir $name/$version
+distname lego-stego_Darwin_all
+checksums sha256 e602a3648ce165414de6858d181c322c5f6a3665ee386eec1bc934e9fa96da07 size 8535002
+extract.mkdir yes
+use_configure no
+build {}
+destroot {
+    xinstall -m 755 $worksrcpath/lego-stego $destroot$prefix/bin/lego-stego
+}
