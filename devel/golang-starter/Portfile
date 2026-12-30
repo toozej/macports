@@ -1,0 +1,19 @@
+PortSystem 1.0
+name golang-starter
+version 1.5.17
+categories devel
+license GPL-3
+maintainers nomaintainer
+description {Golang starter app}
+long_description $description
+homepage https://github.com/toozej/monogo
+master_sites https://github.com/toozej/monogo/releases/download/apps/golang-starter/v1.5.17/
+dist_subdir $name/$version
+distname golang-starter_Darwin_all
+checksums sha256 b438134d80e0188e5067f5ff00150fdf76a8bcdcd6f33d30135f0999869bf223 size 7288359
+extract.mkdir yes
+use_configure no
+build {}
+destroot {
+    xinstall -m 755 $worksrcpath/golang-starter $destroot$prefix/bin/golang-starter
+}
