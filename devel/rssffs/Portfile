@@ -1,0 +1,19 @@
+PortSystem 1.0
+name rssffs
+version 1.5.18
+categories devel
+license GPL-3
+maintainers nomaintainer
+description {"RSS Feed Finder [and] Subscriber"}
+long_description $description
+homepage https://github.com/toozej/monogo
+master_sites https://github.com/toozej/monogo/releases/download/apps/RSSFFS/v1.5.18/
+dist_subdir $name/$version
+distname RSSFFS_Darwin_all
+checksums sha256 7516b4de5b2897d7ecb397147601e6685774810e8983f3f25763ca19331ccb3a size 18613102
+extract.mkdir yes
+use_configure no
+build {}
+destroot {
+    xinstall -m 755 $worksrcpath/RSSFFS $destroot$prefix/bin/RSSFFS
+}
