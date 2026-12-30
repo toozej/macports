@@ -1,0 +1,19 @@
+PortSystem 1.0
+name go-listen
+version 1.4.17
+categories devel
+license GPL-3
+maintainers nomaintainer
+description {"go-listen is a web application that allows users to search for artists and automatically\}
+long_description $description
+homepage https://github.com/toozej/monogo
+master_sites https://github.com/toozej/monogo/releases/download/apps/go-listen/v1.4.17/
+dist_subdir $name/$version
+distname go-listen_Darwin_all
+checksums sha256 61ab6bb053f4dbf955a1667bef2a5cc2990b53b3b739c744be89c6c088196518 size 18395062
+extract.mkdir yes
+use_configure no
+build {}
+destroot {
+    xinstall -m 755 $worksrcpath/go-listen $destroot$prefix/bin/go-listen
+}
