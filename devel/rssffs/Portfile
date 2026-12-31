@@ -1,16 +1,16 @@
 PortSystem 1.0
 name rssffs
-version 1.6.0
+version 1.6.1
 categories devel
 license GPL-3
 maintainers nomaintainer
 description {"RSS Feed Finder [and] Subscriber"}
 long_description $description
 homepage https://github.com/toozej/monogo
-master_sites https://github.com/toozej/monogo/releases/download/apps/RSSFFS/v1.6.0/
+master_sites https://github.com/toozej/monogo/releases/download/apps/RSSFFS/v1.6.1/
 dist_subdir $name/$version
 distname RSSFFS_Darwin_all
-checksums sha256 9c5a7bb80ee1d157ae2bd9b7f1eb7fe2318a0aed0783caa7694d919aa2188a07 size 18614978
+checksums sha256 f484cf7da949d79bc2496bc50583da47b448c5bf8069cdf9e1a4713c5f92512f size 15109146
 extract.mkdir yes
 use_configure no
 build {}
