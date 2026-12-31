@@ -1,16 +1,16 @@
 PortSystem 1.0
 name readme-gen
-version 1.1.1
+version 1.1.2
 categories devel
 license GPL-3
 maintainers nomaintainer
 description {"Generate GitHub profile README.md files from recent public activity"}
 long_description $description
 homepage https://github.com/toozej/monogo
-master_sites https://github.com/toozej/monogo/releases/download/apps/github-readme-gen/v1.1.1/
+master_sites https://github.com/toozej/monogo/releases/download/apps/github-readme-gen/v1.1.2/
 dist_subdir $name/$version
 distname github-readme-gen_Darwin_all
-checksums sha256 4c5017fe51e63d0aaee8c0fbf8fc592f178939d0050eab4d080bc5b56235ead6 size 10488041
+checksums sha256 4ba95ec8d56cedfe240d741b56a3e1c61208828dbd0bde53487049c0acfac5f6 size 10488014
 extract.mkdir yes
 use_configure no
 build {}
