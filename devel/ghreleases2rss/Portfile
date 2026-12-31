@@ -1,16 +1,16 @@
 PortSystem 1.0
 name ghreleases2rss
-version 1.4.0
+version 1.4.1
 categories devel
 license GPL-3
 maintainers nomaintainer
 description {"Subscribe to GitHub projects’ releases in RSS reader"}
 long_description $description
 homepage https://github.com/toozej/monogo
-master_sites https://github.com/toozej/monogo/releases/download/apps/ghreleases2rss/v1.4.0/
+master_sites https://github.com/toozej/monogo/releases/download/apps/ghreleases2rss/v1.4.1/
 dist_subdir $name/$version
 distname ghreleases2rss_Darwin_all
-checksums sha256 b92978901b52fd5d137b848c4ba71d57f9ec551adc66d98258b514b80c5a4424 size 7340495
+checksums sha256 610d97cc815daf2672525884ea5132479f3c349511df07a6c1ba24629781f0ba size 7343841
 extract.mkdir yes
 use_configure no
 build {}
