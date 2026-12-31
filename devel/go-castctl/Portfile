@@ -1,16 +1,16 @@
 PortSystem 1.0
 name go-castctl
-version 0.2.1
+version 0.2.2
 categories devel
 license GPL-3
 maintainers nomaintainer
 description {"Chromecast streaming website powered by Castor and go-app"}
 long_description $description
 homepage https://github.com/toozej/monogo
-master_sites https://github.com/toozej/monogo/releases/download/apps/go-castctl/v0.2.1/
+master_sites https://github.com/toozej/monogo/releases/download/apps/go-castctl/v0.2.2/
 dist_subdir $name/$version
 distname go-castctl_Darwin_all
-checksums sha256 0593d9307550bfea10d6711880b761c85b179bdf62924dd96c2918c86d8b0fc4 size 21962827
+checksums sha256 2f3f129bf027717dcdfdbe3f1409a3a3089be20da8f7e4823af80594206e5bb6 size 21958385
 extract.mkdir yes
 use_configure no
 build {}
