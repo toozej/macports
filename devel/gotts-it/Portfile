@@ -1,16 +1,16 @@
 PortSystem 1.0
 name gotts-it
-version 1.4.1
+version 1.4.2
 categories devel
 license GPL-3
 maintainers nomaintainer
 description {"Go-based Text-To-Speech Tool"}
 long_description $description
 homepage https://github.com/toozej/monogo
-master_sites https://github.com/toozej/monogo/releases/download/apps/gotts-it/v1.4.1/
+master_sites https://github.com/toozej/monogo/releases/download/apps/gotts-it/v1.4.2/
 dist_subdir $name/$version
 distname gotts-it_Darwin_all
-checksums sha256 b89540780ad69bfcdbbac73a99d67eaab073a8e0e2a9ad94e551d06aafec817b size 14849198
+checksums sha256 0f2d475275e247e47588e0c1ff6d70c44bbbac87ba8030fb2fdea0eefe4f141d size 14849159
 extract.mkdir yes
 use_configure no
 build {}
