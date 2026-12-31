@@ -1,16 +1,16 @@
 PortSystem 1.0
 name trails-completionist
-version 2.5.0
+version 2.5.1
 categories devel
 license GPL-3
 maintainers nomaintainer
 description {"Golang application to parse a list of trails, then display a searchable HTML table for ease of tracking completion of trails."}
 long_description $description
 homepage https://github.com/toozej/monogo
-master_sites https://github.com/toozej/monogo/releases/download/apps/trails-completionist/v2.5.0/
+master_sites https://github.com/toozej/monogo/releases/download/apps/trails-completionist/v2.5.1/
 dist_subdir $name/$version
 distname trails-completionist_Darwin_all
-checksums sha256 66d64f200d8bed2a93eb95e39133a8e6ccdfc496aebd2483e260167cd54e8fa4 size 11139598
+checksums sha256 c750de1548137803688e387df5f48b31661df33823c1808f2f28874e460966d9 size 11139600
 extract.mkdir yes
 use_configure no
 build {}
