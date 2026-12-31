@@ -1,16 +1,16 @@
 PortSystem 1.0
 name files2prompt
-version 1.9.0
+version 1.9.1
 categories devel
 license GPL-3
 maintainers nomaintainer
 description {"LLM Prompt Generator From Local Files"}
 long_description $description
 homepage https://github.com/toozej/monogo
-master_sites https://github.com/toozej/monogo/releases/download/apps/files2prompt/v1.9.0/
+master_sites https://github.com/toozej/monogo/releases/download/apps/files2prompt/v1.9.1/
 dist_subdir $name/$version
 distname files2prompt_Darwin_all
-checksums sha256 97a136d3f298bc1336b3e4ec533f33c075527d93c8ca71c54925bc25eb765054 size 7514286
+checksums sha256 61469af3348f2f98fb5dcfb56c214f999b87b0bf31cc1cf63c53711f1fd72593 size 7514281
 extract.mkdir yes
 use_configure no
 build {}
