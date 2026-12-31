@@ -1,16 +1,16 @@
 PortSystem 1.0
 name go-find-liquor
-version 2.1.0
+version 2.1.1
 categories devel
 license GPL-3
 maintainers nomaintainer
 description {"Go Find Liquor (in Oregon)"}
 long_description $description
 homepage https://github.com/toozej/monogo
-master_sites https://github.com/toozej/monogo/releases/download/apps/go-find-liquor/v2.1.0/
+master_sites https://github.com/toozej/monogo/releases/download/apps/go-find-liquor/v2.1.1/
 dist_subdir $name/$version
 distname go-find-liquor_Darwin_all
-checksums sha256 6ab7479fd4977843235683615be3d50bcb3cdf1f7071f56e1c5304769b4df064 size 9067615
+checksums sha256 01f213ee21d00a01400c99b2a1a6cbdbe9b0b6160fb2e3952b9111b711066686 size 9067597
 extract.mkdir yes
 use_configure no
 build {}
