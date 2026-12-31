@@ -1,16 +1,16 @@
 PortSystem 1.0
 name go-sort-out-gh-actions
-version 1.8.0
+version 1.8.2
 categories devel
 license GPL-3
 maintainers nomaintainer
 description {"Find archived, outdated, EOL runtime GitHub Actions in use in GHA Workflows with optional notifications, auto-updates, pinning, and GH Issue creation"}
 long_description $description
 homepage https://github.com/toozej/monogo
-master_sites https://github.com/toozej/monogo/releases/download/apps/go-sort-out-gh-actions/v1.8.0/
+master_sites https://github.com/toozej/monogo/releases/download/apps/go-sort-out-gh-actions/v1.8.2/
 dist_subdir $name/$version
 distname go-sort-out-gh-actions_Darwin_all
-checksums sha256 1ab18d961ab82447bea48b7e0ac0b86518c1f8a2b0ab33715690027fd1365b85 size 10458356
+checksums sha256 41b4e09635e48ebb8290dda8bfe0b59a819f0af2311fad73efbb11f2437ec76e size 10458324
 extract.mkdir yes
 use_configure no
 build {}
