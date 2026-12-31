@@ -1,16 +1,16 @@
 PortSystem 1.0
 name golang-starter
-version 1.6.0
+version 1.6.1
 categories devel
 license GPL-3
 maintainers nomaintainer
 description {Golang starter app}
 long_description $description
 homepage https://github.com/toozej/monogo
-master_sites https://github.com/toozej/monogo/releases/download/apps/golang-starter/v1.6.0/
+master_sites https://github.com/toozej/monogo/releases/download/apps/golang-starter/v1.6.1/
 dist_subdir $name/$version
 distname golang-starter_Darwin_all
-checksums sha256 62d98e4e9486585778af91bcd539d2e2bc72c829833463fbe48edcf7ebd8220d size 7288378
+checksums sha256 b3ce3a812cb23c7e7e426a4836925bfa2d788a3943f1cbd2a9b23bc15ae7197b size 7288410
 extract.mkdir yes
 use_configure no
 build {}
