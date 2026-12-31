@@ -1,0 +1,19 @@
+PortSystem 1.0
+name rss2socials
+version 0.1.0
+categories devel
+license GPL-3
+maintainers nomaintainer
+description {"Watches a RSS feed for new posts, then announces them on Mastodon"}
+long_description $description
+homepage https://github.com/toozej/monogo
+master_sites https://github.com/toozej/monogo/releases/download/apps/rss2socials/v0.1.0/
+dist_subdir $name/$version
+distname rss2socials_Darwin_all
+checksums sha256 88e39ab3f1605453a31503372f68a24e2d25816b738103350e87c53962b95137 size 16463364
+extract.mkdir yes
+use_configure no
+build {}
+destroot {
+    xinstall -m 755 $worksrcpath/rss2socials $destroot$prefix/bin/rss2socials
+}
