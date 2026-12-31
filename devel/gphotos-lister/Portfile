@@ -1,16 +1,16 @@
 PortSystem 1.0
 name gphotos-lister
-version 0.2.1
+version 0.2.2
 categories devel
 license GPL-3
 maintainers nomaintainer
 description {"List original filenames of liked Google Photos album photos"}
 long_description $description
 homepage https://github.com/toozej/monogo
-master_sites https://github.com/toozej/monogo/releases/download/apps/gphotos-lister/v0.2.1/
+master_sites https://github.com/toozej/monogo/releases/download/apps/gphotos-lister/v0.2.2/
 dist_subdir $name/$version
 distname gphotos-lister_Darwin_all
-checksums sha256 3d9d9b47412d833f780cc891b6699f26e07117795969022bc3e0f532a93b8865 size 8884814
+checksums sha256 8c64fa24f5f79dbf132a37f4fefb216f14a9b752c2f303d52bff0e94005bffd8 size 8884828
 extract.mkdir yes
 use_configure no
 build {}
