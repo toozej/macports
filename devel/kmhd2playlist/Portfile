@@ -1,16 +1,16 @@
 PortSystem 1.0
 name kmhd2playlist
-version 1.4.1
+version 1.4.2
 categories devel
 license GPL-3
 maintainers nomaintainer
 description {"Automatically sync songs from KMHD jazz radio to your Spotify playlists"}
 long_description $description
 homepage https://github.com/toozej/monogo
-master_sites https://github.com/toozej/monogo/releases/download/apps/kmhd2playlist/v1.4.1/
+master_sites https://github.com/toozej/monogo/releases/download/apps/kmhd2playlist/v1.4.2/
 dist_subdir $name/$version
 distname kmhd2playlist_Darwin_all
-checksums sha256 d67653c679de07a3a7c63e309b6923d72ce08e0749449118e69f2884d8c337f8 size 8019920
+checksums sha256 69f2297b5ffca59de9d249c68d202ac18de036e942d44fcec9da897b4d862fa6 size 8017784
 extract.mkdir yes
 use_configure no
 build {}
