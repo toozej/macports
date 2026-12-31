@@ -1,16 +1,16 @@
 PortSystem 1.0
 name lego-stego
-version 0.4.1
+version 0.4.2
 categories devel
 license GPL-3
 maintainers nomaintainer
 description {"Go-based CLI tool for Steganography"}
 long_description $description
 homepage https://github.com/toozej/monogo
-master_sites https://github.com/toozej/monogo/releases/download/apps/lego-stego/v0.4.1/
+master_sites https://github.com/toozej/monogo/releases/download/apps/lego-stego/v0.4.2/
 dist_subdir $name/$version
 distname lego-stego_Darwin_all
-checksums sha256 a659cbb318c0f8d50b7217fecee69ae47ab675734649248ea687b771e6b901ce size 8534985
+checksums sha256 f37e969c8a4dc918003ff6d0732e8b106035ff675ad263f44568209481ce0d80 size 8534988
 extract.mkdir yes
 use_configure no
 build {}
